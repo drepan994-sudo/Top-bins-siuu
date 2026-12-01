@@ -1,0 +1,6 @@
+{
+  "name": "Top Bins Arena",
+  "description": "3D football free kick simulator featuring extreme Magnus curve balls and unpredictable aerodynamic knuckle balls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
